@@ -162,13 +162,13 @@ const openTelegram = () => {
 // массив с проектами портфолио
 const projects = [
   {
-    title: "🧠 Memory Game",
-    description: "Find all pairs as fast as you can.",
+    title: "✉️ MailCraft AI",
+    description: "An AI service that writes business emails in seconds: choose the topic, tone, and length.",
     image: img1,
-    tech: "Vue • JS • CSS",
-    category: "Vue",
-    link: "https://alina-eng-art.github.io/memory-game/",
-    github: "https://github.com/Alina-eng-art/memory-game.git"
+    tech: "Next.js • TypeScript • Tailwind • Supabase • Claude AI",
+    category: "Next.js",
+    link: "https://test-tasks-1.vercel.app/",
+    github: "https://github.com/Alina-eng-art/Test-tasks-1.git"
   },
   {
     title: "💻 UI Experience",
@@ -207,13 +207,13 @@ const projects = [
     github: "https://github.com/Alina-eng-art/movie-app.git"
   },
   {
-    title: "🐍 Snake Telegram Bot",
-    description: "Гра в Telegram WebApp з рейтингом",
-    image: img6,
-    tech: "JS • Canvas • WebApp • Node.js • REST API",
-    category: "Fullstack",
-    link: "https://t.me/alina_rpg_bot",
-    github: "https://github.com/Alina-eng-art/telegram-snake-game.git"
+    title: "📈 MediaBuy Landing",
+    description: "Landing page for a performance media buying agency: traffic verticals, ad sources, partners and clear calls to action.",
+    image: img2,
+    tech: "HTML • CSS • JS",
+    category: "Landing",
+    link: "https://alina-eng-art.github.io/Test-tasks/",
+    github: "https://github.com/Alina-eng-art/Test-tasks.git"
   }
 ]
 
@@ -273,24 +273,25 @@ const getCorner = (i) => {
   return corners[i % 4]
 }
 
-// инициализация observer для анимаций при прокрутке
+// ініціалізація observer для анімацій при прокручуванні
 onMounted(() => {
-  // выбираем все элементы с классом reveal
+// вибираємо всі елементи з класом reveal
   const elements = document.querySelectorAll('.reveal')
 
-  // создаём observer для отслеживания видимости элементов
+  // створюємо observer для відстеження видимості елементів
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
-      // если элемент в зоне видимости, добавляем класс show
+
+// якщо елемент у зоні видимості, додаємо клас show
       if (entry.isIntersecting) {
         entry.target.classList.add('show')
       }
     })
   }, {
-    threshold: 0.15 // триггер при 15% видимости элемента
+    threshold: 0.15 // Тригер при 15% видимості елемента
   })
 
-  // начинаем следить за каждым элементом
+// починаємо стежити за кожним елементом
   elements.forEach(el => observer.observe(el))
 })
 

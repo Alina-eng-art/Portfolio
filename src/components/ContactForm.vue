@@ -171,26 +171,26 @@
 import { ref, onMounted } from 'vue'
 import { t } from "../i18n.js";
 
-// переменные для хранения данных формы
+// Змінні для зберігання даних форми
 const name = ref('')
 const email = ref('')
 const message = ref('')
 
-// функция обработки отправки формы
+// функція обробки відправлення форми
 const handleSubmit = () => {
   alert(`Thanks ${name.value}! Message sent 🚀`)
 }
 
-// инициализация анимаций при загрузке компонента
+// ініціалізація анімацій під час завантаження компонента
 onMounted(() => {
 
   // выбираем все элементы которые нужно анимировать
   const elements = document.querySelectorAll('.c-reveal, .c-title')
 
-  // создаём observer для отслеживания видимости элементов
+// створюємо observer для відстеження видимості елементів
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
-      // если элемент видно, добавляем класс с задержкой
+      //якщо елемент видно, додаємо клас із затримкою
       if (entry.isIntersecting) {
         setTimeout(() => {
           entry.target.classList.add('c-show')

@@ -33,7 +33,7 @@
         </button>
       </div>
 
-      <!-- кнопка меню для мобильных устройств -->
+      <!-- кнопка меню для мобільних пристроїв -->
       <div class="burger" @click="toggleMenu">
         ☰
       </div>
@@ -87,7 +87,7 @@ export default {
 
 <style scoped>
 
-/* стили основного хедера/навбара */
+/* стилі основного хедера/навбару */
 .navbar {
   position: fixed;
   top: 0;
@@ -165,7 +165,7 @@ export default {
   gap: 30px;
 }
 
-/* стили навигационных ссылок */
+/* стилі навігаційних посилань */
 .nav-links a {
   text-decoration: none;
   color: #cbd5e1;
@@ -174,12 +174,12 @@ export default {
   transition: 0.3s;
 }
 
-/* эффект при наведении на ссылку */
+/* ефект при наведенні на посилання */
 .nav-links a:hover {
   color: #4facfe;
 }
 
-/* линия под ссылкой при наведении */
+/* лінія під посиланням при наведенні */
 .nav-links a::after {
   content: "";
   position: absolute;
@@ -191,7 +191,7 @@ export default {
   transition: 0.3s;
 }
 
-/* линия появляется при наведении */
+/* лінія з'являється при наведенні */
 .nav-links a:hover::after {
   width: 100%;
 }
@@ -204,15 +204,16 @@ export default {
   cursor: pointer;
 }
 
-/* адаптивные стили для мобильных устройств */
+
+/* адаптивні стилі для мобільних пристроїв */
 @media (max-width: 768px) {
 
-  /* показываем кнопку бургера */
+/* показуємо кнопку бургера */
   .burger {
     display: block;
   }
 
-  /* навигация скрыта и позиционируется абсолютно */
+/* Навігація прихована і позиціонується абсолютно */
   .nav-links {
     position: absolute;
     top: 60px;
@@ -230,18 +231,18 @@ export default {
     transition: 0.3s;
   }
 
-  /* навигация видна когда меню открыто */
+/* навігація видно коли меню відкрито */
   .nav-links.open {
     transform: translateX(0);
   }
 
-  /* логотип на мобильных */
+/* логотип на мобільних */
   .logo {
     left: -60px;
     align-items: center;
   }
-
-  /* кнопка бургера отступ */
+  
+/* кнопка бургера відступ */
   .burger {
     margin-right: -45px;
   }

@@ -2,13 +2,13 @@
   <footer class="footer">
 
     <div class="footer-content">
-
-      <!-- логотип футера -->
+      
+<!-- логотип футера -->
       <div class="footer-logo">
         Alina.dev
       </div>
-
-      <!-- навигационные ссылки -->
+      
+<!-- навігаційні посилання -->
       <div class="footer-links">
         <a href="#home">{{ t().nav.home }}</a>
         <a href="#about">{{ t().nav.about }}</a>
@@ -16,7 +16,7 @@
         <a href="#contact">{{ t().nav.contact }}</a>
       </div>
 
-      <!-- ссылки на социальные сети -->
+<!-- посилання на соціальні мережі -->
       <div class="footer-socials">
         <a href="https://github.com/Alina-eng-art" target="_blank">GitHub</a>
         <a href="https://t.me/alinaigrn" target="_blank">Telegram</a>
@@ -25,7 +25,7 @@
 
     </div>
 
-    <!-- информация об авторских правах внизу -->
+<!-- інформація про авторські права внизу -->
     <div class="footer-bottom">
       {{ t().footer.rights }}
     </div>

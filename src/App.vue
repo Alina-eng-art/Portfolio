@@ -1,18 +1,18 @@
 <template>
 
-  <!-- интро экран с приветствием -->
+  <!-- інтро екран з привітанням -->
   <WelcomeIntro @finished="finishIntro" />
 
-  <!-- навигационная панель показывается после интро -->
+<!-- навігаційна панель відображається після інтро -->
   <Navbar v-if="showSite" />
 
-  <!-- основной контент сайта -->
+<!-- основний контент сайту -->
   <div :class="{ 'site-visible': showSite }" class="site">
 
-    <!-- маршруты приложения (домашняя страница и т.д.) -->
+<!-- маршрути програми (домашня сторінка тощо) -->
     <router-view :showSite="showSite" />
 
-    <!-- футер в конце сайта -->
+<!-- футер наприкінці сайту -->
     <Footer />
 
   </div>
@@ -26,10 +26,10 @@ import WelcomeIntro from './components/WelcomeIntro.vue'
 import Navbar from './components/Navbar.vue'
 import Footer from './components/Footer.vue'
 
-// сайт скрыт пока идет интро
+// сайт прихований поки що йде інтро
 const showSite = ref(false)
 
-// показать сайт после интро
+// показати сайт після інтро
 const finishIntro = () => {
   showSite.value = true
 }

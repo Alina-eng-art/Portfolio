@@ -3,29 +3,28 @@
 
   <div class="hero-container">
 
-    <!-- левая часть с текстом и кнопками -->
+<!-- ліва частина з текстом та кнопками -->
     <div class="hero-content">
 
-      <!-- главный заголовок с тремя строками -->
+     <!-- головний заголовок з трьома рядками -->
       <h1>
         <span class="title-line left">ALINA</span><br>
         <span class="title-line right">{{ t().hero.title1 }}</span><br>
         <span class="title-line left">{{ t().hero.title2 }}</span>
       </h1>
-
-      <!-- печатающийся текст с навыками -->
+     
+<!-- текст із навичками -->
       <p class="subtitle fade-in">{{ typedText }}</p>
-      <!-- описание -->
+<!-- опис -->
       <p class="description fade-in">{{ t().hero.description }}</p>
-
-      <!-- кнопки для перехода к проектам и контактам -->
-      <div class="hero-buttons fade-in">
-        <!-- кнопка для перехода к портфолио -->
+      
+<!-- кнопки для переходу до проектів та контактів -->
+      <div class="hero-buttons fade-in">       
+<!-- кнопка для переходу до портфоліо -->
         <button class="hero-btn" @click="scrollToProjects">
           {{ t().hero.projects }}
         </button>
-
-        <!-- кнопка для перехода к контактам -->
+        <!-- кнопка для переходу до контактів -->
         <button class="hero-btnn" @click="scrollToContact">
           {{ t().hero.contact }}
         </button>

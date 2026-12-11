@@ -77,7 +77,7 @@ img {
   box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
-/* основной блок героя */
+/* основной блок */
 .hero {
   position: relative;
   z-index: 1;
@@ -90,7 +90,7 @@ img {
   overflow: hidden;
 }
 
-/* световой фон позади героя */
+/* световой фон позади  */
 .hero::before {
   content: "";
   position: absolute;
@@ -104,7 +104,7 @@ img {
   z-index: 0;
 }
 
-/* контейнер контента героя */
+/* контейнер контента */
 .hero-container {
   width: 90%;
   max-width: 1200px;
@@ -114,12 +114,12 @@ img {
   gap: 40px;
 }
 
-/* блок с текстом героя */
+/* блок с текстом  */
 .hero-content {
   max-width: 600px;
 }
 
-/* заголовок героя */
+/* заголовок */
 .hero-content h1 {
   position: relative;
   margin-top: 100px;
@@ -155,7 +155,7 @@ img {
   margin-top: 20px;
 }
 
-/* основная кнопка */
+/* основна кнопка */
 .hero-btn {
   font-family: 'Inter', sans-serif;
   letter-spacing: 0.5px;
@@ -171,7 +171,7 @@ img {
   transition: 0.3s;
 }
 
-/* вторая кнопка */
+/* друга кнопка */
 .hero-btnn {
   font-family: 'Inter', sans-serif;
   letter-spacing: 0.5px;
@@ -187,7 +187,7 @@ img {
   transition: 0.3s;
 }
 
-/* эффект наведения на кнопки */
+/* ефект наведення на кнопки */
 .hero-btn:hover,
 .hero-btnn:hover {
   transform: translateY(-3px);
@@ -271,7 +271,7 @@ img {
   animation: float 6s ease-in-out infinite;
 }
 
-/* glow эффект для карточки */
+/* glow ефект для картки */
 .code-card::after {
   content: "";
   position: absolute;
@@ -284,7 +284,7 @@ img {
   z-index: -1;
 }
 
-/* главная карточка */
+/* головна картка */
 .code-card.main {
   width: 320px;
   top: 360px;
@@ -292,31 +292,27 @@ img {
   z-index: 2;
 }
 
-/* позиции остальных карточек */
+/* позиції інших карток */
 .card1 { top: 150px; right: -100px; }
 .card2 { top: 200px; right: 250px; }
 .card3 { bottom: 350px; right: -300px; }
 .card4 { top: 40px; right: -200px; }
 .card5 { top: -40px; right: 170px; }
 
-/* эффект наведения на карточку */
-.code-card:hover {
-  transform: translateY(-10px) scale(1.05);
-}
 
-/* анимация плавания карточек */
+/* анімація плавання карток */
 @keyframes float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-15px); }
 }
 
-/* стиль кода в карточке */
+/* стиль коду у картці */
 .code-card code {
   color: #7dd3fc;
   white-space: pre-wrap;
 }
 
-/* прозрачные карточки */
+/* прозорі картки */
 .code-card.card2,
 .code-card.card3,
 .code-card.card4 {
@@ -385,7 +381,7 @@ img {
 .site-visible .title-line:nth-of-type(2) { transition-delay: 0.5s; }
 .site-visible .title-line:nth-of-type(3) { transition-delay: 0.8s; }
 
-/* плавное появление с размытием */
+/* плавна поява з розмиттям */
 .fade-in {
   opacity: 0;
   filter: blur(10px);
@@ -573,7 +569,7 @@ img {
   }
 }
 
-/* адаптация для 480px */
+/* адаптація для 480px */
 @media (max-width: 480px) {
 
   .hero-content h1 {
@@ -604,7 +600,7 @@ img {
   }
 }
 
-/* секция about */
+/* секція about */
 .about {
   padding-top: 60px;
   min-height: 100svh;
@@ -614,7 +610,7 @@ img {
   scroll-snap-align: none;
 }
 
-/* контейнер с двумя колонками */
+/* контейнер із двома колонками */
 .about-container {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
@@ -849,7 +845,7 @@ img {
   gap: 20px;
 }
 
-/* карточка опыта */
+/* картка досвіду */
 .exp-card {
   position: relative;
   padding: 15px;
@@ -893,7 +889,7 @@ img {
   transition: all 0.3s ease;
 }
 
-/* адаптация для планшета */
+/* адаптація для планшета */
 @media (max-width: 1200px) {
   .about-container {
     grid-template-columns: 1fr;
@@ -905,7 +901,7 @@ img {
   }
 }
 
-/* адаптация для мобилки */
+/* адаптація для мобілки */
 @media (max-width: 768px) {
   .about {
     padding: 80px 20px;
@@ -924,7 +920,7 @@ img {
   }
 }
 
-/* адаптация для маленьких экранов */
+/* адаптація для маленьких екранів */
 @media (max-width: 480px) {
   .about-text h2 {
     font-size: 26px;
@@ -1198,7 +1194,7 @@ img {
   margin: 0 auto;
 }
 
-/* карточка портфолио */
+/* картка портфоліо */
 .portfolio-card {
   display: flex;
   flex-direction: column;
@@ -1291,7 +1287,7 @@ button {
   transition: all 0.3s ease;
 }
 
-/* кнопка действия */
+/* кнопка дії */
 .hero-btn1 {
   margin-top: 25px;
   padding: 14px 30px;
@@ -1339,28 +1335,28 @@ button {
   color: rgba(226, 232, 240, 0.8);
 }
 
-/* адаптация для десктопа */
+/* адаптація для робочого столу */
 @media (min-width: 1200px) {
   .portfolio-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
-/* адаптация для 1200px */
+/* адаптація для 1200px */
 @media (max-width: 1200px) {
   .portfolio-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
-/* адаптация для планшета */
+/* адаптація для планшета */
 @media (max-width: 900px) {
   .portfolio-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* адаптация для телефона */
+/* адаптація для телефону */
 @media (max-width: 600px) {
   .portfolio-grid {
     grid-template-columns: 1fr;
@@ -1377,7 +1373,7 @@ button {
   color: white;
 }
 
-/* заголовок контактов */
+/* заголовок контактів */
 .c-title {
   display: flex;
   align-items: center;
@@ -1392,13 +1388,13 @@ button {
   transition: all 0.8s ease;
 }
 
-/* когда заголовок появляется */
+/* коли заголовок з'являється */
 .c-title.c-show {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* линии вокруг заголовка */
+/* лінії навколо заголовка */
 .c-title::before,
 .c-title::after {
   content: "";
@@ -1706,7 +1702,8 @@ button {
   box-shadow: 0 0 25px rgba(0, 150, 255, 0.7);
 }
 
-/* адаптация для 900px */
+
+/* адаптація для 900px */
 @media (max-width: 900px) {
   .c-wrapper {
     flex-direction: column;
@@ -1874,7 +1871,7 @@ button {
   letter-spacing: 6px;
 
   background: linear-gradient(90deg, #ffffff, #bfe8ff, #ffffff);
-  -webkit-background-clip: text;
+  -webkit-background-clip: text; 
   -webkit-text-fill-color: transparent;
 
   text-shadow:
@@ -2004,12 +2001,12 @@ button {
   transition: width 1.4s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-/* анимация мигания */
+/* анімація миготіння */
 @keyframes blink {
   50% { opacity: 0; }
 }
 
-/* анимация появления иконки */
+/* анімація появи іконки */
 @keyframes iconFade {
   to {
     opacity: 1;
@@ -2058,7 +2055,7 @@ body,
   }
 }
 
-/* адаптация для телефона */
+/* адаптація для телефону */
 @media (max-width: 500px) {
   .intro-icons {
     flex-wrap: wrap;
@@ -2089,7 +2086,7 @@ body,
   }
 }
 
-/* градиентный фон с движением */
+/* градієнтний фон з рухом */
 .gradient-bg {
   background:
     radial-gradient(circle at 50% 50%, rgba(0, 120, 255, 0.15), rgba(2, 6, 23, 1) 60%),
