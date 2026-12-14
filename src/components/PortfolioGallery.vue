@@ -189,14 +189,15 @@ const projects = [
     github: "https://github.com/Alina-eng-art/Weather-app.git"
   },
   {
-    title: "🚗 Smart Vehicle UI",
-    description: "Interactive car dashboard UI with animations.",
-    image: img4,
-    tech: "React • Vite • UI Animation • CSS",
-    category: "React",
-    link: "https://alina-eng-art.github.io/Smart-Vehicle-UI/",
-    github: "https://github.com/Alina-eng-art/Smart-Vehicle-UI.git"
-  },
+  title: "⏱️ Time Tracker",
+  description: "Full-stack time tracking application with user authentication, task management, timer functionality, and detailed reports with CSV export.",
+  image: img4,
+  tech: "NestJS • TypeScript • React • REST API • PostgreSQL",
+  category: "Full Stack",
+  link: "https://time-tracker-fullstack-ktik.onrender.com",
+  github: "https://github.com/Alina-eng-art/time-tracker-fullstack.git"
+},
+
   {
     title: "🎬 Movie App",
     description: "Movie Search App",
